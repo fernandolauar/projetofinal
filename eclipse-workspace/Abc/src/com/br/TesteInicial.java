@@ -14,7 +14,7 @@ public class TesteInicial {
 
 		System.out.println(teste[0].length);
 		
-		
+		System.out.println("djalsdjfa");
 
 		
 	}
