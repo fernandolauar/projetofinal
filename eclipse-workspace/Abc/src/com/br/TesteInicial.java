@@ -19,6 +19,8 @@ public class TesteInicial {
 
 		System.out.println("teste teste");
 		System.out.println("testando mais ainda");
+		
+		System.out.println("testando mais ainda");
 	}
 
 }
